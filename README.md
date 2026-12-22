@@ -4,9 +4,13 @@ A Windows desktop app for managing publication records in a local SQLite databas
 
 **Windows · Python 3.11+ · Japanese interface**
 
+[Download ResearchLog for Windows](https://github.com/musaibou/ResearchLog/releases/latest) · [日本語ガイド](#日本語ガイド)
+
+![Browser preview of 82 publications with search and print controls](screenshots/library.webp)
+
 ## Quick start
 
-1. Download the project using **Code → Download ZIP** and extract all files.
+1. Download the desktop ZIP from [Releases](https://github.com/musaibou/ResearchLog/releases/latest) and extract all files.
 2. Install [Python for Windows](https://www.python.org/downloads/windows/) with Tk and SQLite. No additional packages are required.
 3. Double-click `Start.cmd`. Choose **新規作成** to create a database or **DB を開く** to open a ResearchLog database.
 4. Add PMIDs or DOIs, one per line. Enter a contact email for PubMed requests.
@@ -18,6 +22,26 @@ A Windows desktop app for managing publication records in a local SQLite databas
 - All records start checked. Search only changes which rows you see. Click **検索結果のみ** to select just the matching papers.
 - Edits affect the open database directly. Exporting a selection keeps the original database open.
 - Refreshing metadata covers the entire database. ResearchLog retains source records in PubMed XML or Crossref/DataCite JSON.
+
+## Screenshots
+
+### Start a publication database
+
+Create a new database or open an existing one. The counters show how many papers are visible, selected for export, or excluded.
+
+![ResearchLog desktop before opening a database](screenshots/workspace.webp)
+
+### Import by PMID or DOI
+
+Paste one identifier per line. For PubMed requests, enter your own contact email.
+
+![Registration dialog with a sample PMID and masked email](screenshots/import.webp)
+
+### Record author roles
+
+Click the corresponding author and co-first author columns to mark multiple authors. Use the note field for your own records.
+
+![Author editor with two corresponding authors and two co-first authors](screenshots/authors.webp)
 
 ## Privacy
 
