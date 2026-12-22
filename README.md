@@ -23,6 +23,15 @@ A Windows desktop app for managing publication records in a local SQLite databas
 - Edits affect the open database directly. Exporting a selection keeps the original database open.
 - Refreshing metadata covers the entire database. ResearchLog retains source records in PubMed XML or Crossref/DataCite JSON.
 
+## Create a formatted publication list with ChatGPT
+
+1. Check the papers to include. Use **検索結果のみ** to select only the current search results.
+2. Choose **DB を保存（選択分）** and save a separate SQLite file. Review it before sharing. It includes notes and earlier versions of the selected records.
+3. Attach the exported file to ChatGPT with the [Japanese prompt template](ResearchLog-Prompt-JA.txt). Optionally attach a CV or grant application template.
+4. Specify the format and author highlighting you need. Review the resulting list against the original records.
+
+This optional step is manual. ResearchLog does not send your database to ChatGPT.
+
 ## Screenshots
 
 ### Start a publication database
@@ -59,6 +68,16 @@ ResearchLog は、論文業績を手元の SQLite で管理する Windows アプ
 **検索だけでは、非表示の論文もチェックが入っていれば出力されます。** チェックを外しても元の論文は残ります。「アップデート」は全件が対象です。
 
 共有前にメモや原本の履歴をご確認ください。バックアップの復元方法やデータの送信先は[操作説明](README.txt)をご覧ください。
+
+### ChatGPT で提出用の業績リストを作る
+
+1. 必要な論文にチェックを入れ、「出力対象」の件数を確認します。検索した論文だけを使う場合は「検索結果のみ」を押します。
+2. 「DB を保存（選択分）」で、マスターとは別に `publications.sqlite3` などの名前で保存します。
+3. 選択分にもメモや過去の原本が含まれます。外部に共有できる内容か確認してから、保存した SQLite を自分で ChatGPT に添付します。アプリからの自動送信はありません。
+4. [依頼テンプレート](ResearchLog-Prompt-JA.txt)の内容を貼り付け、用途や書式を指定します。提出先の Word 様式や記入例があれば一緒に添付します。
+5. 完成したファイルの件数、著者順、責任著者・共同筆頭著者の記号を確認します。
+
+> 依頼例　添付の SQLite から科研費申請用の業績リストを Word で作ってください。新しい順に並べ、申請者名を太字にし、責任著者には *、共同筆頭著者には † を付けてください。プレプリントは別枠にしてください。
 
 ## License
 
